@@ -1,0 +1,67 @@
+```css
+
+body {
+
+  margin: 0;
+
+  overflow: hidden;
+
+  background: #e0c097; /* cor deserto */
+
+  font-family: Arial, sans-serif;
+
+}
+
+#hud {
+
+  position: absolute;
+
+  top: 10px;
+
+  left: 10px;
+
+  color: #222;
+
+  z-index: 10;
+
+}
+
+#game {
+
+  width: 100vw;
+
+  height: 100vh;
+
+  position: relative;
+
+}
+
+#gun {
+
+  position: absolute;
+
+  bottom: 20px;
+
+  left: 50%;
+
+  width: 120px;
+
+  transform: translateX(-50%);
+
+}
+
+.monster {
+
+  position: absolute;
+
+  width: 50px;
+
+  height: 50px;
+
+  background: url('https://cdn-icons-png.flaticon.com/512/951/951251.png') no-repeat center/cover;
+
+  cursor: pointer;
+
+}
+
+```
